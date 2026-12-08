@@ -1,0 +1,6 @@
+Symbole: 5 + 6
+A = 5
+Działanie = +
+B = 6
+Jednakowe klatki: 10
+Czas: 03:16:16

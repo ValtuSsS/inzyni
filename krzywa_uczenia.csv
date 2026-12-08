@@ -1,0 +1,11 @@
+wariant,probek_na_klase,probek_razem,dokladnosc_procent,czas_treningu_s,czas_rozpoznawania_s,liczba_wektorow_nosnych
+bez_rozmycia,250,3000,98.09,0.3,3.0,1402
+z_rozmyciem,250,3000,98.41,0.4,3.2,1450
+bez_rozmycia,500,6000,98.5,0.8,5.1,2133
+z_rozmyciem,500,6000,98.83,0.9,5.0,2174
+bez_rozmycia,1000,12000,98.78,2.5,8.3,3186
+z_rozmyciem,1000,12000,99.06,2.7,8.8,3289
+bez_rozmycia,2000,24000,99.11,10.0,12.8,4729
+z_rozmyciem,2000,24000,99.25,10.3,12.6,4729
+bez_rozmycia,3200,38400,99.22,20.5,16.2,6015
+z_rozmyciem,3200,38400,99.31,20.5,16.3,6029

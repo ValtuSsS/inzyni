@@ -1,0 +1,22 @@
+Model: StandardScaler + SVC (jądro RBF)
+Data treningu: 2026-12-02 13:37
+Parametr C: 5
+Parametr gamma: 0.003
+Liczba próbek treningowych: 48000 (trening + walidacja z PHCD)
+Liczba wektorów nośnych: 6604
+Czas treningu: 23.8 s
+Ziarno losowania podziału danych: 42
+
+HOG wariant: z_rozmyciem
+HOG rozmiar okna: (32, 32)
+HOG rozmiar bloku: (16, 16)
+HOG krok bloku: (8, 8)
+HOG rozmiar komórki: (8, 8)
+HOG liczba kierunków: 9
+Rozmycie Gaussa przed HOG: 3 x 3
+
+Python: 3.10.11
+scikit-learn: 1.7.2
+NumPy: 2.2.6
+OpenCV: 4.13.0
+joblib: 1.5.3

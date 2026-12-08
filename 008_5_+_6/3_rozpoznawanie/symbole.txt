@@ -1,0 +1,3 @@
+symbol 0: 5, proporcja 1.046, reguła minusa: True, prostokąt (130, 175, 158, 151)
+symbol 1: +, proporcja 1.230, reguła minusa: True, prostokąt (344, 208, 91, 74)
+symbol 2: 6, proporcja 0.844, reguła minusa: True, prostokąt (483, 171, 119, 141)
